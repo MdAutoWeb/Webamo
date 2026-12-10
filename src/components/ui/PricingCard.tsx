@@ -37,9 +37,15 @@ export default function PricingCard({
         </span>
       )}
 
-      <div className={`text-[11px] font-semibold tracking-[0.14em] uppercase mb-4 ${featured ? "text-white/50" : "text-[#6B7280]"}`}>
+      <div className={`text-[11px] font-semibold tracking-[0.14em] uppercase mb-2 ${featured ? "text-white/50" : "text-[#6B7280]"}`}>
         {plan.name}
       </div>
+
+      {plan.tagline && (
+        <p className={`text-[13px] leading-[1.4] mb-4 ${featured ? "text-white/55" : "text-[#6B7280]"}`}>
+          {plan.tagline}
+        </p>
+      )}
 
       <div className="mb-1">
         <span className={`text-[38px] font-bold tracking-[-0.03em] leading-none ${featured ? "text-white" : "text-[#0A0A0A]"}`}>

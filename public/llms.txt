@@ -1,40 +1,48 @@
 # Webamo
-> Webdesign en bedrijfsautomatisatie voor KMO's en zelfstandigen in Brugge en Vlaanderen.
+> Websites, webshops en automations voor lokale zaken in Oostkamp, Brugge en West-Vlaanderen.
 
-Webamo is een webdesign en automatisatie bureau gevestigd in Brugge, België.
-Actief in Brugge, Oostkamp, West-Vlaanderen en heel Vlaanderen.
+Webamo is een webdesignbureau in Oostkamp (België). We bouwen conversiegerichte websites en webshops voor horeca, food, winkels en vakmannen, plus automatisatie waar dat echt tijd bespaart.
 
 ## Diensten
-- Professionele websites voor zelfstandigen en KMO's
-- Conversiegerichte webdesign met focus op leads en afspraken
-- Bedrijfsautomatisatie via Airtable en CRM-systemen
-- Lokale SEO en Google Business Profile optimalisatie
+- Websites op maat (BASIS, STARTER, GROEI)
+- Webshops met afhaalflow (kassakoppeling op aanvraag)
+- Websites voor horeca en food
+- Websites voor vakmannen
+- Automations: leadopvolging, bevestigingsmails, reviews
+- Lokale SEO voor West-Vlaanderen
 
 ## Cases
-- KH-Reflexologie: webdesign voor reflexologiepraktijk in Brugge
-- Dakralux: website + Airtable CRM voor dakwerkbedrijf in West-Vlaanderen
+- Smart-ijs (Wingene): website, webshop, CRM, Qguard-kassa, Dish-reservaties, menukaarten
+- Luxapaint (Oostkamp): basiswebsite voor schilderszaak
+- Dakralux, RB Schilderwerken, Van Waes Schilderwerken, KH-Reflexologie
 
 ## Doelregio
-Brugge, West-Vlaanderen, Vlaanderen, België
+Oostkamp, Brugge, Torhout, Zedelgem, Wingene, West-Vlaanderen, Vlaanderen
 
 ## Contact
-info@webamo.be | +32 493 527 360 | https://webamo.be/contact
+info@webamo.be | +32 493 527 360 | https://www.webamo.be/contact
+Ondernemingsnr. BE 1038.257.613
+Tulpenstraat 27, 8020 Oostkamp
 
 ## Pagina's
-- / : Homepage, webdesign en automatisatie voor kleine bedrijven
-- /diensten : Websites, lokale SEO en automation
-- /cases : Portfolio met resultaten
-- /tarieven : Prijzen en pakketten (BASIS, Starter, Groei)
-- /contact : Gratis gesprek plannen
-- /webdesign-brugge : Website laten maken in Brugge en Oostkamp
-- /website-laten-maken-oostkamp : Website laten maken in Oostkamp
-- /website-laten-maken-zedelgem : Website laten maken in Zedelgem
-- /website-laten-maken-torhout : Website laten maken in Torhout
-- /website-laten-maken-wingene : Website laten maken in Wingene
-- /meer-offertes-met-website : Meer offertes via een conversiegerichte website
-- /website-met-automatische-opvolging : Website met automatische leadopvolging
-- /google-reviews-automatiseren : Google reviews automatiseren voor vakmannen
-- /minder-administratie : Minder administratie via automatisatie
-- /website-voor-vakmannen : Website voor schrijnwerkers, schilders en dakwerkers
+- / : Homepage, websites en webshops voor lokale zaken
+- /diensten : Websites, webshops en automations
+- /cases : Portfolio
+- /cases/smart-ijs : Case Smart-ijs
+- /cases/luxapaint : Case Luxapaint
+- /tarieven : Prijzen (BASIS, STARTER, GROEI + webshop)
+- /webshop-laten-maken : Webshop laten maken
+- /website-voor-horeca : Website voor horeca en food
+- /website-voor-vakmannen : Website voor vakmannen
+- /webdesign-brugge : Webdesign Brugge
+- /website-laten-maken-oostkamp : Website laten maken Oostkamp
+- /website-laten-maken-zedelgem : Website laten maken Zedelgem
+- /website-laten-maken-torhout : Website laten maken Torhout
+- /website-laten-maken-wingene : Website laten maken Wingene
+- /meer-offertes-met-website : Meer offertes met website
+- /website-met-automatische-opvolging : Automatische leadopvolging
+- /google-reviews-automatiseren : Google reviews automatiseren
+- /minder-administratie : Minder administratie
+- /contact : Gratis gesprek
 - /privacy : Privacybeleid
 - /cookies : Cookiebeleid

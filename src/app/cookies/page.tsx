@@ -4,7 +4,7 @@ import LegalLayout from "@/components/legal/LegalLayout";
 export const metadata: Metadata = {
   title: "Cookiebeleid",
   description: "Cookiebeleid van Webamo. Informatie over cookies en vergelijkbare technologieën op webamo.be.",
-  alternates: { canonical: "https://webamo.be/cookies" },
+  alternates: { canonical: "https://www.webamo.be/cookies" },
 };
 
 export default function CookiesPage() {

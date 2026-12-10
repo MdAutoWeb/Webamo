@@ -7,6 +7,13 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/privacybeleid", destination: "/privacy", permanent: true },
+      // Apex → www (permanent). Primair ook in Vercel Domains instellen.
+      {
+        source: "/:path*",
+        has: [{ type: "host" as const, value: "webamo.be" }],
+        destination: "https://www.webamo.be/:path*",
+        permanent: true,
+      },
     ];
   },
   async headers() {

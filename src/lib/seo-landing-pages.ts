@@ -77,7 +77,7 @@ export const cityFaq = (city: string) => [
 export const seoPages: Record<string, SeoPageConfig> = {
   "website-laten-maken-oostkamp": {
     path: "/website-laten-maken-oostkamp",
-    metaTitle: "Website laten maken Oostkamp | Webamo",
+    metaTitle: "Website laten maken Oostkamp",
     metaDescription:
       "Website laten maken in Oostkamp? Webamo bouwt snelle, conversiegerichte sites voor vakmannen en KMO's in de regio Brugge. Lokale SEO, live in 1-2 weken. Vanaf €695.",
     eyebrow: "Webdesign · Oostkamp",
@@ -101,7 +101,7 @@ export const seoPages: Record<string, SeoPageConfig> = {
 
   "website-laten-maken-zedelgem": {
     path: "/website-laten-maken-zedelgem",
-    metaTitle: "Website laten maken Zedelgem | Webamo",
+    metaTitle: "Website laten maken Zedelgem",
     metaDescription:
       "Website laten maken in Zedelgem? Professionele sites voor zelfstandigen en vakmannen in West-Vlaanderen. Lokale SEO, snelle oplevering. Webamo, regio Brugge.",
     eyebrow: "Webdesign · Zedelgem",
@@ -125,7 +125,7 @@ export const seoPages: Record<string, SeoPageConfig> = {
 
   "website-laten-maken-torhout": {
     path: "/website-laten-maken-torhout",
-    metaTitle: "Website laten maken Torhout | Webamo",
+    metaTitle: "Website laten maken Torhout",
     metaDescription:
       "Website laten maken in Torhout? Webamo helpt vakmannen en KMO's in West-Vlaanderen met een snelle, leadgerichte website. Regio Brugge. Gratis gesprek.",
     eyebrow: "Webdesign · Torhout",
@@ -149,7 +149,7 @@ export const seoPages: Record<string, SeoPageConfig> = {
 
   "website-laten-maken-wingene": {
     path: "/website-laten-maken-wingene",
-    metaTitle: "Website laten maken Wingene | Webamo",
+    metaTitle: "Website laten maken Wingene",
     metaDescription:
       "Website laten maken in Wingene? Conversiegerichte websites voor vakmannen en kleine bedrijven in de regio Brugge en West-Vlaanderen. Webamo, snel live.",
     eyebrow: "Webdesign · Wingene",
@@ -173,7 +173,7 @@ export const seoPages: Record<string, SeoPageConfig> = {
 
   "meer-offertes-met-website": {
     path: "/meer-offertes-met-website",
-    metaTitle: "Meer offertes met website | Webamo voor vakmannen",
+    metaTitle: "Meer offertes met website voor vakmannen",
     metaDescription:
       "Meer offertes met website? Zo trek je als schrijnwerker, schilder of dakwerker meer aanvragen aan via Google. Webamo bouwt sites die converteren in West-Vlaanderen.",
     eyebrow: "Leads · Vakmannen",
@@ -241,7 +241,7 @@ export const seoPages: Record<string, SeoPageConfig> = {
 
   "website-met-automatische-opvolging": {
     path: "/website-met-automatische-opvolging",
-    metaTitle: "Website met automatische opvolging | Webamo",
+    metaTitle: "Website met automatische opvolging",
     metaDescription:
       "Website met automatische opvolging voor vakmannen en KMO's. Geen leads meer vergeten. Webamo: site + CRM-flow in Brugge en West-Vlaanderen.",
     eyebrow: "Automatisatie · Leads",
@@ -309,7 +309,7 @@ export const seoPages: Record<string, SeoPageConfig> = {
 
   "google-reviews-automatiseren": {
     path: "/google-reviews-automatiseren",
-    metaTitle: "Google reviews automatiseren | Webamo",
+    metaTitle: "Google reviews automatiseren",
     metaDescription:
       "Google reviews automatiseren voor vakmannen en KMO's. Meer 5-sterren reviews zonder handmatig zeuren. Webamo in Brugge en West-Vlaanderen.",
     eyebrow: "Automatisatie · Reviews",
@@ -377,7 +377,7 @@ export const seoPages: Record<string, SeoPageConfig> = {
 
   "minder-administratie": {
     path: "/minder-administratie",
-    metaTitle: "Minder administratie voor vakmannen | Webamo",
+    metaTitle: "Minder administratie voor vakmannen",
     metaDescription:
       "Minder administratie dankzij automatisatie. Websites, leads en opvolging voor schrijnwerkers, schilders en dakwerkers in Brugge en West-Vlaanderen.",
     eyebrow: "Automatisatie · Efficiëntie",
@@ -445,7 +445,7 @@ export const seoPages: Record<string, SeoPageConfig> = {
 
   "website-voor-vakmannen": {
     path: "/website-voor-vakmannen",
-    metaTitle: "Website voor vakmannen | Webamo Brugge",
+    metaTitle: "Website voor vakmannen Brugge",
     metaDescription:
       "Website voor vakmannen: schrijnwerkers, schilders, dakwerkers. Conversiegericht webdesign en automatisatie in Brugge en West-Vlaanderen. Vanaf €695.",
     eyebrow: "Webdesign · Vakmannen",

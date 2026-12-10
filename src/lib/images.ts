@@ -21,5 +21,13 @@ export const images = {
     khReflexologie: imageSrc("cases", "kh-reflexologie.png"),
     rbSchilderwerken: imageSrc("cases", "rb-schilderwerken.png"),
     vanWaesSchilderwerken: imageSrc("cases", "sw-van-waes.png"),
+    /** Smart-ijs: home + webshop screenshots */
+    smartIjs: imageSrc("cases", "smart-ijs-home-desktop.jpg"),
+    smartIjsShop: imageSrc("cases", "smart-ijs-desktop.jpg"),
+    smartIjsDesktop: imageSrc("cases", "smart-ijs-desktop.jpg"),
+    smartIjsMobile: imageSrc("cases", "smart-ijs-mobile.jpg"),
+    smartIjsHomeDesktop: imageSrc("cases", "smart-ijs-home-desktop.jpg"),
+    smartIjsHomeMobile: imageSrc("cases", "smart-ijs-home-mobile.jpg"),
+    luxapaint: imageSrc("cases", "luxapaint.jpg"),
   },
 } as const;

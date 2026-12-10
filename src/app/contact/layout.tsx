@@ -6,12 +6,12 @@ export const metadata: Metadata = withSocialMetadata({
   title: "Contact",
   description:
     "Neem contact op met Webamo voor websites en automatisatie in Brugge en West-Vlaanderen. Bel, mail of stuur een bericht.",
-  alternates: { canonical: "https://webamo.be/contact" },
+  alternates: { canonical: "https://www.webamo.be/contact" },
   openGraph: {
-    title: "Contact | Webamo",
+    title: "Contact",
     description:
-      "Neem contact op met Webamo voor websites en automatisatie in Brugge en West-Vlaanderen.",
-    url: "https://webamo.be/contact",
+      "Neem contact op met Webamo voor websites, webshops en automations in Oostkamp en West-Vlaanderen.",
+    url: "https://www.webamo.be/contact",
   },
 });
 

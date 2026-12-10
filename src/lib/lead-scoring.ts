@@ -1,5 +1,3 @@
-import { AIRTABLE_HELP_OPTIONS } from "@/lib/airtable-lead";
-
 export type LeadPriority = "Hoog" | "Normaal" | "Laag";
 
 export type LeadProcessInput = {
@@ -13,6 +11,13 @@ export type LeadProcessInput = {
   telefoon?: string;
 };
 
+export const LEAD_HELP_OPTIONS = [
+  "Nieuwe website",
+  "Website + automatisatie (funnels, e-mails, CRM, etc)",
+  "Bestaande website verbeteren (snelheid / conversie, automatisatie)",
+  "Ik weet het nog niet precies",
+] as const;
+
 const SERVICE_SCORES: { match: (d: string) => boolean; points: number }[] = [
   { match: (d) => d.includes("website + automatisatie"), points: 40 },
   { match: (d) => d.includes("nieuwe website"), points: 25 },
@@ -23,11 +28,11 @@ function normalizeDienstLabel(raw: string): string {
   return raw.trim().toLowerCase();
 }
 
-/** Mapt formulierwaarden naar geldige Airtable-opties */
+/** Mapt formulierwaarden naar bekende dienst-opties */
 export function normalizeDienstOptions(dienst: string[] | undefined): string[] {
   if (!dienst?.length) return [];
 
-  const valid = new Set<string>(AIRTABLE_HELP_OPTIONS);
+  const valid = new Set<string>(LEAD_HELP_OPTIONS);
   const result: string[] = [];
 
   for (const item of dienst) {
@@ -37,7 +42,7 @@ export function normalizeDienstOptions(dienst: string[] | undefined): string[] {
       continue;
     }
     const lower = trimmed.toLowerCase();
-    const match = AIRTABLE_HELP_OPTIONS.find(
+    const match = LEAD_HELP_OPTIONS.find(
       (opt) =>
         opt.toLowerCase() === lower ||
         opt.toLowerCase().includes(lower) ||

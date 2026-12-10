@@ -22,12 +22,19 @@ const sizes = {
 };
 
 export default function Button({ href, variant = "primary", size = "md", className = "", children, ...rest }: Props) {
+  const classes = `inline-flex items-center gap-2 font-medium transition-colors whitespace-nowrap ${variants[variant]} ${sizes[size]} ${className}`;
+  const external = href.startsWith("http") || href.startsWith("tel:") || href.startsWith("mailto:");
+
+  if (external) {
+    return (
+      <a href={href} className={classes} {...rest}>
+        {children}
+      </a>
+    );
+  }
+
   return (
-    <Link
-      href={href}
-      className={`inline-flex items-center gap-2 font-medium transition-colors whitespace-nowrap ${variants[variant]} ${sizes[size]} ${className}`}
-      {...rest}
-    >
+    <Link href={href} className={classes} {...rest}>
       {children}
     </Link>
   );

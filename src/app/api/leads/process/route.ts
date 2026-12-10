@@ -13,7 +13,7 @@ export async function POST(req: Request) {
     const body = (await req.json()) as ProcessBody;
 
     if (body.websiteTrap?.trim()) {
-      return NextResponse.json({ ok: true, recordId: null });
+      return NextResponse.json({ ok: true, mailId: null });
     }
 
     const naam = body.naam?.trim();
@@ -39,7 +39,7 @@ export async function POST(req: Request) {
 
     return NextResponse.json({
       ok: true,
-      recordId: result.recordId,
+      mailId: result.mailId,
       score: result.score,
       priority: result.priority,
       nextAction: result.nextAction,
@@ -47,16 +47,19 @@ export async function POST(req: Request) {
   } catch (err) {
     const message = err instanceof Error ? err.message : "UNKNOWN";
 
-    if (message === "AIRTABLE_NOT_CONFIGURED") {
+    if (message === "MAIL_NOT_CONFIGURED") {
       return NextResponse.json(
-        { error: "Leadopslag is niet geconfigureerd." },
+        { error: "Mail is niet geconfigureerd (SMTP_HOST / SMTP_USER / SMTP_PASS)." },
         { status: 500 }
       );
     }
 
-    if (message === "AIRTABLE_CREATE_FAILED") {
+    if (message === "MAIL_SEND_FAILED") {
       return NextResponse.json(
-        { error: "Lead kon niet worden opgeslagen in Airtable." },
+        {
+          error:
+            "Je bericht kon niet worden verstuurd. Probeer opnieuw of mail naar info@webamo.be.",
+        },
         { status: 500 }
       );
     }

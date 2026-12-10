@@ -1,11 +1,9 @@
-import { cases } from "@/lib/data";
 import { images } from "@/lib/images";
-
-const SITE_URL = "https://webamo.be";
+import { SITE_URL } from "@/lib/site";
 
 export const localBusinessJsonLd = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": ["LocalBusiness", "ProfessionalService"],
   "@id": `${SITE_URL}/#organization`,
   name: "Webamo",
   image: `${SITE_URL}${images.brand.logo}`,
@@ -13,20 +11,24 @@ export const localBusinessJsonLd = {
   telephone: "+32493527360",
   email: "info@webamo.be",
   priceRange: "€€",
+  taxID: "BE1038257613",
+  vatID: "BE1038257613",
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Brugge",
+    streetAddress: "Tulpenstraat 27",
+    postalCode: "8020",
+    addressLocality: "Oostkamp",
     addressRegion: "West-Vlaanderen",
     addressCountry: "BE",
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 51.2093,
-    longitude: 3.2247,
+    latitude: 51.155,
+    longitude: 3.231,
   },
   areaServed: [
-    "Brugge",
     "Oostkamp",
+    "Brugge",
     "Torhout",
     "Zedelgem",
     "Wingene",
@@ -34,25 +36,11 @@ export const localBusinessJsonLd = {
     "Vlaanderen",
   ],
   description:
-    "Conversiegerichte websites en automatisaties voor kleine bedrijven in Brugge en Vlaanderen.",
+    "Websites, webshops en automations voor lokale zaken in Oostkamp, Brugge en West-Vlaanderen.",
   sameAs: [
     "https://www.facebook.com/profile.php?id=61577447082676",
     "https://www.linkedin.com/company/webamo",
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5",
-    reviewCount: String(cases.filter((c) => c.testimonialText && c.testimonialAuthor).length),
-    bestRating: "5",
-  },
-  review: cases
-    .filter((c) => c.testimonialText && c.testimonialAuthor)
-    .map((c) => ({
-      "@type": "Review",
-      author: { "@type": "Person", name: c.testimonialAuthor },
-      reviewBody: c.testimonialText,
-      reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
-    })),
 } as const;
 
 export const websiteJsonLd = {
@@ -69,7 +57,7 @@ export const contactPageJsonLd = {
   "@type": "ContactPage",
   "@id": `${SITE_URL}/contact#webpage`,
   url: `${SITE_URL}/contact`,
-  name: "Contact | Webamo",
+  name: "Contact",
   isPartOf: { "@id": `${SITE_URL}/#website` },
   about: { "@id": `${SITE_URL}/#organization` },
   mainEntity: { "@id": `${SITE_URL}/#organization` },
@@ -80,7 +68,7 @@ export const homePageJsonLd = {
   "@type": "WebPage",
   "@id": `${SITE_URL}/#webpage`,
   url: SITE_URL,
-  name: "Website laten maken Brugge & West-Vlaanderen | Webamo",
+  name: "Website of webshop laten maken | Brugge & West-Vlaanderen | Webamo",
   isPartOf: { "@id": `${SITE_URL}/#website` },
   about: { "@id": `${SITE_URL}/#organization` },
   mainEntity: { "@id": `${SITE_URL}/#organization` },

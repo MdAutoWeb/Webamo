@@ -2,6 +2,14 @@ import Image from "next/image";
 import Link from "next/link";
 import type { SiteCase } from "@/lib/data";
 
+function isPlaceholder(src: string) {
+  return src.includes("placeholder");
+}
+
+function isDraftCopy(text: string) {
+  return /\[(CIJFER|QUOTE|BEELD|VUL IN)\]/i.test(text);
+}
+
 export default function CaseCard({
   c,
   featured = false,
@@ -10,6 +18,7 @@ export default function CaseCard({
   featured?: boolean;
 }) {
   const dark = c.variant === "dark";
+  const placeholder = isPlaceholder(c.image);
 
   return (
     <div
@@ -21,13 +30,20 @@ export default function CaseCard({
         <div
           className={`w-full h-[220px] ${dark ? "bg-[#1a1a1a]" : "bg-[#EDE9E3]"} relative overflow-hidden`}
         >
-          <Image
-            src={c.image}
-            alt={`Screenshot ${c.name}`}
-            fill
-            className="object-cover object-left-top"
-            sizes="(max-width: 768px) 85vw, 380px"
-          />
+          {placeholder ? (
+            <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-[#E5E7EB] text-[#6B7280]">
+              <span className="text-[15px] font-semibold tracking-wide">[BEELD]</span>
+              <span className="text-[12px] text-[#9CA3AF]">{c.name}</span>
+            </div>
+          ) : (
+            <Image
+              src={c.image}
+              alt={`Screenshot ${c.name}`}
+              fill
+              className="object-cover object-left-top"
+              sizes="(max-width: 768px) 85vw, 380px"
+            />
+          )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
           <div className="absolute bottom-0 left-0 right-0 flex gap-2 flex-wrap px-6 pb-5">
             {c.tags.map((t) => (
@@ -46,7 +62,6 @@ export default function CaseCard({
         </div>
       </Link>
 
-      {/* Content */}
       <div className="flex flex-1 flex-col px-6 py-5">
         <a
           href={c.href}
@@ -60,7 +75,9 @@ export default function CaseCard({
           <div
             className={`font-bold text-[20px] tracking-[-0.02em] leading-[1.2] mb-2 hover:text-[#2563EB] transition-colors ${dark ? "text-white" : "text-[#0A0A0A]"}`}
           >
-            "{c.quote}"
+            {isDraftCopy(c.quote) ? c.name : (
+              <>&ldquo;{c.quote}&rdquo;</>
+            )}
           </div>
         </Link>
         <p
@@ -69,29 +86,33 @@ export default function CaseCard({
           {c.description}
         </p>
 
-        {/* Results */}
-        <ul className="space-y-[6px]">
-          {c.results.slice(0, 3).map((r) => (
-            <li key={r} className="flex items-start gap-[8px]">
-              <svg
-                className="w-[14px] h-[14px] mt-[2px] shrink-0 text-[#2563EB]"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <polyline points="20 6 9 17 4 12" />
-              </svg>
-              <span
-                className={`text-[12px] leading-[1.5] ${dark ? "text-white/70" : "text-[#374151]"}`}
-              >
-                {r}
-              </span>
-            </li>
-          ))}
-        </ul>
+        {c.results.filter((r) => !isDraftCopy(r)).length > 0 && (
+          <ul className="space-y-[6px]">
+            {c.results
+              .filter((r) => !isDraftCopy(r))
+              .slice(0, 3)
+              .map((r) => (
+                <li key={r} className="flex items-start gap-[8px]">
+                  <svg
+                    className="w-[14px] h-[14px] mt-[2px] shrink-0 text-[#2563EB]"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span
+                    className={`text-[12px] leading-[1.5] ${dark ? "text-white/70" : "text-[#374151]"}`}
+                  >
+                    {r}
+                  </span>
+                </li>
+              ))}
+          </ul>
+        )}
 
         <Link
           href={`/cases/${c.slug}`}

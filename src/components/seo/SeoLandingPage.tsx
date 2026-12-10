@@ -3,10 +3,11 @@ import Link from "next/link";
 import Button from "@/components/ui/Button";
 import FAQSection from "@/components/sections/FAQSection";
 import type { SeoPageConfig } from "@/lib/seo-landing-pages";
+import { SITE_URL } from "@/lib/site";
 import { withSocialMetadata } from "@/lib/site-metadata";
 
 export function buildSeoMetadata(config: SeoPageConfig): Metadata {
-  const url = `https://webamo.be${config.path}`;
+  const url = `${SITE_URL}${config.path}`;
   return withSocialMetadata({
     title: config.metaTitle,
     description: config.metaDescription,
@@ -20,7 +21,7 @@ export function buildSeoMetadata(config: SeoPageConfig): Metadata {
 }
 
 export default function SeoLandingPage({ config }: { config: SeoPageConfig }) {
-  const url = `https://webamo.be${config.path}`;
+  const url = `${SITE_URL}${config.path}`;
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -36,7 +37,7 @@ export default function SeoLandingPage({ config }: { config: SeoPageConfig }) {
     "@context": "https://schema.org",
     "@type": "Service",
     name: config.h1,
-    provider: { "@id": "https://webamo.be/#organization" },
+    provider: { "@id": `${SITE_URL}/#organization` },
     areaServed: config.areaServed,
     url,
     description: config.metaDescription,

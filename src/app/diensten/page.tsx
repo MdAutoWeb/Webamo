@@ -3,68 +3,74 @@ import Button from "@/components/ui/Button";
 import CTASection from "@/components/sections/CTASection";
 import { agents } from "@/lib/agents";
 import { automationServices } from "@/lib/data";
+import { euro, PRICES } from "@/lib/pricing";
+import { SITE_URL } from "@/lib/site";
 import { withSocialMetadata } from "@/lib/site-metadata";
+import Link from "next/link";
 
 export const metadata: Metadata = withSocialMetadata({
   title: "Diensten",
-  description: "Website, webshop en automatisatie voor kleine bedrijven in Brugge en Vlaanderen. Alles op maat, snel geleverd.",
-  alternates: { canonical: "https://webamo.be/diensten" },
+  description:
+    "Website, webshop (eventueel gekoppeld aan je kassa) en automations voor horeca, food en winkels in West-Vlaanderen.",
+  alternates: { canonical: `${SITE_URL}/diensten` },
   openGraph: {
-    title: "Diensten | Webamo",
-    description: "Website, webshop en automatisatie voor kleine bedrijven in Brugge en Vlaanderen. Alles op maat, snel geleverd.",
-    url: "https://webamo.be/diensten",
+    title: "Diensten",
+    description:
+      "Website, webshop en automations voor lokale zaken in Brugge en West-Vlaanderen. Kassakoppeling op aanvraag.",
+    url: `${SITE_URL}/diensten`,
   },
 });
 
 const serviceJsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Webdesign & Automatisatie",
-  provider: { "@id": "https://webamo.be/#organization" },
-  areaServed: { "@type": "AdministrativeArea", name: "Vlaanderen" },
+  name: "Webdesign, webshop & automations",
+  provider: { "@id": `${SITE_URL}/#organization` },
+  areaServed: { "@type": "AdministrativeArea", name: "West-Vlaanderen" },
   serviceType: [
     "Webdesign",
     "Webshop ontwikkeling",
+    "Kassakoppeling",
     "Marketing automatisatie",
     "Lead automatisatie",
-    "Chatflows",
     "Lokale SEO",
   ],
-  url: "https://webamo.be/diensten",
+  url: `${SITE_URL}/diensten`,
 };
 
 const diensten = [
   {
     id: "website",
     tag: "Website",
-    title: "Conversiegerichte website op maat",
-    body: "Geen dure agency, geen WordPress template. We bouwen een snelle, mobielvriendelijke site die bezoekers omzet in klanten. Elke sectie heeft een doel: contactformulier, telefoonnummer, vertrouwen opbouwen.",
+    title: "Gevonden worden in Google",
+    body: "Een snelle, mobiele site die toont wat je doet en bezoekers laat bellen, mailen of bestellen. Gebouwd om te converteren, geen standaardtemplate.",
     bullets: [
       "Mobiel-first design",
+      "Lokale SEO-basis",
+      "Contactformulier met bevestiging",
       "Snel laden (Core Web Vitals)",
-      "Contactformulier met automatische bevestiging",
-      "Domein + hosting inbegrepen",
-      "Technisch onderhoud elke maand",
+      "Domein, hosting en onderhoud inbegrepen in het pakket",
+    ],
+  },
+  {
+    id: "webshop",
+    tag: "Webshop & bestellen",
+    title: "Online verkopen, eventueel gekoppeld aan je kassa",
+    body: "Bestellingen, admin en betalingen. Je houdt je bestaande kassa; een koppeling is mogelijk op aanvraag, nooit standaard inbegrepen.",
+    bullets: [
+      `Webshop op maat (vanaf +${euro(PRICES.webshopSetupFrom)})`,
+      "Mollie of Stripe, of betalen bij afhaling",
+      "Admin voor producten en bestellingen",
+      "Kassakoppeling: op aanvraag",
+      "Nieuwsbrief en kortingscodes: op aanvraag",
     ],
   },
   {
     id: "automatisatie",
-    tag: "Automatisatie",
+    tag: "Automations",
     title: automationServices.title,
     body: automationServices.body,
     bullets: automationServices.bullets,
-  },
-  {
-    id: "webshop",
-    tag: "Webshop",
-    title: "Online verkopen zonder gedoe",
-    body: "Betaling, beheer en bestellingen volledig geregeld. We bouwen een snelle webshop op maat, zonder abonnementskosten van derde platformen.",
-    bullets: [
-      "Mollie of Stripe betaling",
-      "Admin panel voor producten",
-      "Domein + hosting inbegrepen",
-      "Mobiel-first design",
-    ],
   },
 ];
 
@@ -79,10 +85,13 @@ export default function DienstenPage() {
       <section className="max-w-[1120px] mx-auto px-5 pt-16 pb-12 md:pt-24">
         <div className="text-[11px] font-semibold tracking-[0.14em] uppercase text-[#9CA3AF] mb-4">Diensten</div>
         <h1 className="font-bold text-[40px] md:text-[52px] tracking-[-0.03em] leading-[1.05] mb-5 max-w-[700px]">
-          Alles wat je nodig hebt<br />om online te groeien
+          Website, webshop
+          <br />
+          en automations
         </h1>
         <p className="text-[16px] text-[#6B7280] leading-[1.65] max-w-[520px]">
-          Van website tot webshop tot automatisatie, met één doel: meer klanten voor jouw bedrijf.
+          Voor lokale zaken die meer klanten willen en online willen verkopen,
+          met minder administratie.
         </p>
       </section>
 
@@ -178,6 +187,23 @@ export default function DienstenPage() {
           </div>
         </section>
       ))}
+
+      <section className="max-w-[1120px] mx-auto px-5 py-12">
+        <div className="flex flex-wrap gap-x-6 gap-y-3 text-[14px] font-medium">
+          <Link href="/webshop-laten-maken" className="text-[#2563EB] hover:underline">
+            Webshop laten maken →
+          </Link>
+          <Link href="/website-voor-horeca" className="text-[#2563EB] hover:underline">
+            Website voor horeca &amp; food →
+          </Link>
+          <Link href="/website-voor-vakmannen" className="text-[#2563EB] hover:underline">
+            Website voor vakmannen →
+          </Link>
+          <Link href="/tarieven" className="text-[#2563EB] hover:underline">
+            Tarieven →
+          </Link>
+        </div>
+      </section>
 
       <CTASection />
     </>

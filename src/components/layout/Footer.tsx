@@ -6,6 +6,9 @@ const nav = [
   { href: "/diensten", label: "Diensten" },
   { href: "/cases", label: "Cases" },
   { href: "/tarieven", label: "Tarieven" },
+  { href: "/webshop-laten-maken", label: "Webshop laten maken" },
+  { href: "/website-voor-horeca", label: "Voor horeca & food" },
+  { href: "/website-voor-vakmannen", label: "Voor vakmannen" },
   { href: "/webdesign-brugge", label: "Webdesign Brugge" },
   { href: "/contact", label: "Contact" },
 ];
@@ -53,8 +56,8 @@ export default function Footer() {
           <div className="sm:col-span-2 lg:col-span-1">
             <Logo href="/" variant="dark" />
             <p className="mt-4 text-[13px] text-white/50 leading-[1.7] max-w-[260px]">
-              Websites en automatisaties voor kleine bedrijven in Brugge,
-              Oostkamp, West-Vlaanderen en Vlaanderen.
+              Websites, webshops en automations voor lokale zaken in Oostkamp,
+              Brugge en West-Vlaanderen.
             </p>
           </div>
 
@@ -65,7 +68,7 @@ export default function Footer() {
             links={automatisatieLinks}
           />
 
-          {/* Contact — altijd zichtbaar */}
+          {/* Contact - altijd zichtbaar */}
           <div>
             <div className="text-[11px] font-semibold tracking-[0.14em] uppercase text-white/30 mb-4">
               Contact
@@ -87,7 +90,7 @@ export default function Footer() {
                   info@webamo.be
                 </a>
               </li>
-              <li>Brugge, West-Vlaanderen</li>
+              <li>Oostkamp, West-Vlaanderen</li>
             </ul>
 
             <div className="flex gap-4 mt-6">
@@ -143,9 +146,15 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-3 text-[12px] text-white/30">
-          <span>
-            © {new Date().getFullYear()} Webamo. Alle rechten voorbehouden.
-          </span>
+          <div className="flex flex-col sm:flex-row items-center gap-1 sm:gap-3 text-center sm:text-left">
+            <span>
+              © {new Date().getFullYear()} Webamo. Alle rechten voorbehouden.
+            </span>
+            <span className="hidden sm:inline text-white/15" aria-hidden>
+              ·
+            </span>
+            <span>Ondernemingsnr. BE 1038.257.613</span>
+          </div>
           <div className="flex gap-5">
             <Link
               href="/privacy"

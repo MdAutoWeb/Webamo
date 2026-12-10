@@ -120,7 +120,7 @@ export default function ContactPage() {
                   <circle cx="12" cy="10" r="3" />
                 </svg>
               </div>
-              Brugge, West-Vlaanderen
+              Oostkamp, West-Vlaanderen
             </li>
           </ul>
         </div>

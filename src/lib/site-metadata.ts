@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
-const siteUrl = "https://webamo.be";
-
-/** Absolute URL — vereist voor Facebook, WhatsApp, LinkedIn */
-export const ogImageUrl = `${siteUrl}/images/brand/webamo-og-dark.png`;
+/** Absolute URL - vereist voor Facebook, WhatsApp, LinkedIn */
+export const ogImageUrl = `${SITE_URL}/images/brand/webamo-og-dark.png`;
 
 export const defaultOgImages: NonNullable<Metadata["openGraph"]>["images"] = [
   {

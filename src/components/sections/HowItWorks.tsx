@@ -4,17 +4,17 @@ const steps = [
   {
     num: "01",
     title: "Gratis gesprek",
-    body: "We leren je bedrijf kennen: wie je klanten zijn, wat je doelen zijn, wat er nu ontbreekt. Geen verplichtingen.",
+    body: "We leren je zaak kennen: wat je verkoopt, wie je klanten zijn, en wat er online ontbreekt. Geen verplichtingen.",
   },
   {
     num: "02",
-    title: "Bouwen & lanceren",
-    body: "Binnen 1 week bouwen we je website en automatisaties. Jij keurt goed, wij lanceren. Snel en zonder gedoe.",
+    title: "Bouwen en lanceren",
+    body: "We bouwen je website of webshop, testen op mobiel en zetten alles live. Jij keurt goed, wij leveren.",
   },
   {
     num: "03",
-    title: "Leads binnenhalen",
-    body: "Je site staat live, Google vindt je, leads komen automatisch binnen in Airtable. Jij focust op je vak.",
+    title: "Klanten binnenhalen",
+    body: "Je bent vindbaar, bestellingen of aanvragen komen binnen, en jij focust op je zaak.",
   },
 ];
 
@@ -24,10 +24,10 @@ export default function HowItWorks() {
       <div className="max-w-[1120px] mx-auto px-5 py-16 md:py-24">
         <div className="text-center mb-12">
           <div className="text-[11px] font-semibold tracking-[0.14em] uppercase text-white/30 mb-3">
-            Hoe het werkt
+            Werkwijze
           </div>
           <h2 className="font-bold text-[32px] md:text-[40px] tracking-[-0.025em] leading-[1.1] text-white">
-            Van gesprek tot leads
+            Van gesprek tot klanten
             <br />
             in 3 stappen
           </h2>

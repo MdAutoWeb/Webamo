@@ -12,12 +12,12 @@ export const metadata: Metadata = withSocialMetadata({
   title: "Website laten maken Brugge & Oostkamp",
   description:
     "Website laten maken in Brugge of Oostkamp? Webamo bouwt snelle, conversiegerichte websites voor zelfstandigen en KMO's in West-Vlaanderen. Vanaf €695, live in 1-2 weken.",
-  alternates: { canonical: "https://webamo.be/webdesign-brugge" },
+  alternates: { canonical: "https://www.webamo.be/webdesign-brugge" },
   openGraph: {
-    title: "Webdesign Brugge | Webamo",
+    title: "Webdesign Brugge",
     description:
       "Professionele websites voor bedrijven in Brugge. Op maat, mobiel-first en gericht op meer leads.",
-    url: "https://webamo.be/webdesign-brugge",
+    url: "https://www.webamo.be/webdesign-brugge",
   },
 });
 
@@ -25,9 +25,9 @@ const serviceJsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Webdesign Brugge",
-  provider: { "@id": "https://webamo.be/#organization" },
+  provider: { "@id": "https://www.webamo.be/#organization" },
   areaServed: { "@type": "City", name: "Brugge" },
-  url: "https://webamo.be/webdesign-brugge",
+  url: "https://www.webamo.be/webdesign-brugge",
 };
 
 const faqJsonLd = {

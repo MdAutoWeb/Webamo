@@ -5,6 +5,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { images } from "@/lib/images";
 import { homePageJsonLd, localBusinessJsonLd, websiteJsonLd } from "@/lib/local-business-schema";
+import { SITE_URL } from "@/lib/site";
 import { defaultOgImages, defaultTwitter } from "@/lib/site-metadata";
 
 const inter = Inter({
@@ -15,12 +16,12 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Webamo | Websites & Automations | Brugge",
+    default: "Website of webshop laten maken | Brugge & West-Vlaanderen | Webamo",
     template: "%s | Webamo",
   },
   description:
-    "Website laten maken in Brugge en West-Vlaanderen? Webamo bouwt conversiegerichte websites en automatisatie voor KMO's. Meer leads, minder handmatig werk.",
-  metadataBase: new URL("https://webamo.be"),
+    "Website of webshop laten maken in Brugge, Oostkamp en West-Vlaanderen? Voor horeca, food, winkels en vakmannen. Vanaf €695 excl. btw.",
+  metadataBase: new URL(SITE_URL),
   openGraph: {
     siteName: "Webamo",
     locale: "nl_BE",
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
     images: defaultOgImages,
   },
   twitter: defaultTwitter,
-  alternates: { canonical: "https://webamo.be" },
+  alternates: { canonical: SITE_URL },
   manifest: "/manifest.webmanifest",
   icons: {
     icon: [{ url: images.brand.favicon, sizes: "32x32", type: "image/png" }],

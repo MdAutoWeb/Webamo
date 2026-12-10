@@ -1,28 +1,42 @@
 import type { Metadata } from "next";
 import { withSocialMetadata } from "@/lib/site-metadata";
 import { homePageJsonLd } from "@/lib/local-business-schema";
+import { faqHome } from "@/lib/data";
+import { euro, PRICES } from "@/lib/pricing";
+import { SITE_URL } from "@/lib/site";
 import Hero from "@/components/sections/Hero";
-import SocialProofBar from "@/components/sections/SocialProofBar";
-import PainSection from "@/components/sections/PainSection";
-import DienstenSection from "@/components/sections/DienstenSection";
+import SmartIjsFeature from "@/components/sections/SmartIjsFeature";
+import OnlineOrdering from "@/components/sections/OnlineOrdering";
+import WhatWeDo from "@/components/sections/WhatWeDo";
+import ForWho from "@/components/sections/ForWho";
 import HowItWorks from "@/components/sections/HowItWorks";
 import CasesSection from "@/components/sections/CasesSection";
-import TestimonialSection from "@/components/sections/TestimonialSection";
+import HomePricing from "@/components/sections/HomePricing";
+import FAQSection from "@/components/sections/FAQSection";
 import CTASection from "@/components/sections/CTASection";
 import FadeUp from "@/components/ui/FadeUp";
 
 export const metadata: Metadata = withSocialMetadata({
-  title: "Website laten maken Brugge & West-Vlaanderen",
-  description:
-    "Website laten maken in Brugge, Oostkamp en West-Vlaanderen? Webamo bouwt conversiegerichte websites en automatisatie voor KMO's. Snel live, lokaal SEO-proof.",
-  alternates: { canonical: "https://webamo.be" },
+  title: "Website of webshop laten maken | Brugge & West-Vlaanderen",
+  description: `Website of webshop laten maken in Brugge, Oostkamp en West-Vlaanderen? Voor horeca, food en winkels. Vanaf ${euro(PRICES.basisSetup)} excl. btw.`,
+  alternates: { canonical: SITE_URL },
   openGraph: {
-    title: "Website laten maken Brugge | Webamo",
+    title: "Website of webshop laten maken | Brugge & West-Vlaanderen | Webamo",
     description:
-      "Professionele websites en automatisatie voor kleine bedrijven in Brugge en West-Vlaanderen. Meer leads, minder handmatig werk.",
-    url: "https://webamo.be",
+      "Websites en webshops voor horeca, food en winkels in Brugge en West-Vlaanderen. Gevonden worden en online bestellingen binnenhalen.",
+    url: SITE_URL,
   },
 });
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqHome.map(({ q, a }) => ({
+    "@type": "Question",
+    name: q,
+    acceptedAnswer: { "@type": "Answer", text: a },
+  })),
+};
 
 export default function HomePage() {
   return (
@@ -31,24 +45,34 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homePageJsonLd) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
       <Hero />
       <FadeUp>
-        <SocialProofBar />
+        <SmartIjsFeature />
       </FadeUp>
       <FadeUp>
-        <PainSection />
+        <OnlineOrdering />
       </FadeUp>
       <FadeUp>
-        <DienstenSection />
+        <WhatWeDo />
       </FadeUp>
       <FadeUp>
-        <HowItWorks />
+        <ForWho />
       </FadeUp>
       <FadeUp>
         <CasesSection />
       </FadeUp>
       <FadeUp>
-        <TestimonialSection />
+        <HomePricing />
+      </FadeUp>
+      <FadeUp>
+        <HowItWorks />
+      </FadeUp>
+      <FadeUp>
+        <FAQSection items={faqHome} />
       </FadeUp>
       <FadeUp>
         <CTASection />

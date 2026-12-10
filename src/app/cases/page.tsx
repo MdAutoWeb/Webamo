@@ -6,12 +6,14 @@ import { withSocialMetadata } from "@/lib/site-metadata";
 
 export const metadata: Metadata = withSocialMetadata({
   title: "Cases",
-  description: "Bekijk hoe Webamo websites en automations bouwt die echt werken. Echte resultaten voor echte bedrijven in Brugge en Vlaanderen.",
-  alternates: { canonical: "https://webamo.be/cases" },
+  description:
+    "Cases van Webamo: Smart-ijs, Luxapaint, RB Schilderwerken en meer. Websites, webshops en automations voor lokale zaken in West-Vlaanderen.",
+  alternates: { canonical: "https://www.webamo.be/cases" },
   openGraph: {
-    title: "Cases | Webamo",
-    description: "Bekijk hoe Webamo websites en automations bouwt die echt werken. Echte resultaten voor echte bedrijven in Brugge en Vlaanderen.",
-    url: "https://webamo.be/cases",
+    title: "Cases",
+    description:
+      "Van ijssalon met webshop tot vakmannen met CRM: bekijk wat we bouwden.",
+    url: "https://www.webamo.be/cases",
   },
 });
 

@@ -4,7 +4,7 @@ import LegalLayout from "@/components/legal/LegalLayout";
 export const metadata: Metadata = {
   title: "Privacybeleid",
   description: "Privacybeleid van Webamo. Lees hoe we omgaan met jouw persoonlijke gegevens.",
-  alternates: { canonical: "https://webamo.be/privacy" },
+  alternates: { canonical: "https://www.webamo.be/privacy" },
 };
 
 export default function PrivacyPage() {
