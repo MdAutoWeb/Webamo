@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 
 export default function ContactPage() {
@@ -62,9 +63,19 @@ export default function ContactPage() {
             <br />
             gesprek
           </h1>
-          <p className="text-[15px] text-[#6B7280] leading-[1.65] mb-8 max-w-[400px]">
+          <p className="text-[15px] text-[#6B7280] leading-[1.65] mb-4 max-w-[400px]">
             We bekijken samen wat er ontbreekt en hoe snel we dat kunnen oplossen. Geen
             verplichtingen.
+          </p>
+          <p className="text-[14px] text-[#6B7280] leading-[1.65] mb-8 max-w-[400px]">
+            Wil je weten wat een website kost?{" "}
+            <Link
+              href="/offerte-website"
+              className="font-medium text-[#2563EB] hover:underline"
+            >
+              Zo vraag je een offerte voor je website aan
+            </Link>
+            .
           </p>
 
           <ul className="space-y-4 text-[14px] text-[#374151]">

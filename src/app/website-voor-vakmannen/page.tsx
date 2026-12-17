@@ -184,6 +184,20 @@ export default function VakmannenPage() {
       </section>
 
       <FAQSection items={faq} />
+
+      <section className="max-w-[720px] mx-auto px-5 py-10">
+        <p className="text-[14px] text-[#6B7280] leading-[1.65]">
+          Zoek je breder naar een{" "}
+          <Link
+            href="/webdesign-brugge"
+            className="font-medium text-[#2563EB] hover:underline"
+          >
+            website laten maken in Brugge
+          </Link>
+          ? Bekijk wat we voor lokale zaken in Brugge en de regio doen.
+        </p>
+      </section>
+
       <CTASection
         title={
           <>

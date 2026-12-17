@@ -86,6 +86,17 @@ export default function ForWho() {
           </div>
         ))}
       </div>
+
+      <p className="mt-10 text-[14px] text-[#6B7280] leading-[1.65] max-w-[640px]">
+        Op zoek naar een{" "}
+        <Link
+          href="/webdesign-brugge"
+          className="font-medium text-[#2563EB] hover:underline"
+        >
+          website laten maken in Brugge
+        </Link>
+        ? Bekijk wat we voor zaken in Brugge en de regio doen.
+      </p>
     </section>
   );
 }

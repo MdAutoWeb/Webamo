@@ -13,9 +13,13 @@ export default function CTASection({
     </>
   ),
   body = "Plan een gratis gesprek. Of bel / WhatsApp. We antwoorden snel.",
+  primaryLabel = "Gratis gesprek plannen",
+  primaryHref = "/contact",
 }: {
   title?: React.ReactNode;
   body?: string;
+  primaryLabel?: string;
+  primaryHref?: string;
 }) {
   const reduced = useReducedMotion();
 
@@ -36,8 +40,8 @@ export default function CTASection({
             animate={reduced ? undefined : { scale: [1, 1.025, 1] }}
             transition={{ duration: 2.4, repeat: Infinity, ease: "easeInOut" }}
           >
-            <Button href="/contact" variant="primary" size="lg">
-              Gratis gesprek plannen
+            <Button href={primaryHref} variant="primary" size="lg">
+              {primaryLabel}
             </Button>
           </motion.div>
           <Button href={`tel:${PHONE_E164}`} variant="outline-dark" size="lg">

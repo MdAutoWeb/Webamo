@@ -109,6 +109,23 @@ export default function DienstenPage() {
               </span>
               <h2 className="font-bold text-[28px] md:text-[34px] tracking-[-0.025em] leading-[1.15] mb-4">{title}</h2>
               <p className="text-[15px] text-[#6B7280] leading-[1.65] mb-6">{body}</p>
+              {id === "website" && (
+                <p className="text-[14px] text-[#6B7280] leading-[1.65] mb-6">
+                  <Link
+                    href="/webdesign-brugge"
+                    className="font-medium text-[#2563EB] hover:underline"
+                  >
+                    Website laten maken in Brugge
+                  </Link>
+                  {" · "}
+                  <Link
+                    href="/offerte-website"
+                    className="font-medium text-[#2563EB] hover:underline"
+                  >
+                    Offerte website aanvragen
+                  </Link>
+                </p>
+              )}
               <Button href="/contact" variant="primary" size="md">Vraag vrijblijvend aan</Button>
             </div>
             <div className={`bg-white rounded-[16px] border border-[#E5E7EB] p-7 ${i % 2 === 1 ? "md:order-1" : ""}`}>

@@ -151,9 +151,36 @@ export default function SeoLandingPage({ config }: { config: SeoPageConfig }) {
           </Link>
           .
         </p>
+        {config.path.startsWith("/website-laten-maken-") && (
+          <p className="mt-4 text-[14px] text-[#6B7280]">
+            Bekijk ook{" "}
+            <Link
+              href="/webdesign-brugge"
+              className="font-medium text-[#2563EB] hover:underline"
+            >
+              website laten maken in Brugge
+            </Link>
+            .
+          </p>
+        )}
       </section>
 
       <FAQSection items={config.faq} />
+
+      {config.path === "/meer-offertes-met-website" && (
+        <section className="max-w-[720px] mx-auto px-5 pb-10">
+          <p className="text-[14px] text-[#6B7280] leading-[1.65]">
+            Zoek je zelf een offerte voor een nieuwe website? Bekijk dan{" "}
+            <Link
+              href="/offerte-website"
+              className="font-medium text-[#2563EB] hover:underline"
+            >
+              offerte website aanvragen
+            </Link>
+            .
+          </p>
+        </section>
+      )}
 
       <section className="bg-[#0A0A0A]">
         <div className="max-w-[720px] mx-auto px-5 py-16 md:py-20 text-center">

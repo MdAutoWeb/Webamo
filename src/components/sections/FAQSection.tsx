@@ -1,6 +1,12 @@
 import type { FaqItem } from "@/lib/data";
 
-export default function FAQSection({ items }: { items: FaqItem[] }) {
+export default function FAQSection({
+  items,
+  title = "Veelgestelde vragen",
+}: {
+  items: FaqItem[];
+  title?: string;
+}) {
   return (
     <section className="max-w-[720px] mx-auto px-5 py-16 md:py-24">
       <div className="text-center mb-10">
@@ -8,7 +14,7 @@ export default function FAQSection({ items }: { items: FaqItem[] }) {
           FAQ
         </div>
         <h2 className="font-bold text-[32px] md:text-[38px] tracking-[-0.025em] leading-[1.1]">
-          Veelgestelde vragen
+          {title}
         </h2>
       </div>
       <div>

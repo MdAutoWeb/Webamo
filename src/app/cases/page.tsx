@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import CaseCard from "@/components/ui/CaseCard";
 import CTASection from "@/components/sections/CTASection";
 import { cases } from "@/lib/data";
@@ -36,6 +37,16 @@ export default function CasesPage() {
             <CaseCard key={c.slug} c={c} />
           ))}
         </div>
+        <p className="mt-10 text-[14px] text-[#6B7280] leading-[1.65]">
+          Wil je zelf een{" "}
+          <Link
+            href="/webdesign-brugge"
+            className="font-medium text-[#2563EB] hover:underline"
+          >
+            website laten maken in Brugge
+          </Link>
+          ?
+        </p>
       </section>
 
       <CTASection />

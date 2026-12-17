@@ -31,6 +31,7 @@ Tulpenstraat 27, 8020 Oostkamp
 - /cases/smart-ijs : Case Smart-ijs
 - /cases/luxapaint : Case Luxapaint
 - /tarieven : Prijzen (BASIS, STARTER, GROEI + webshop)
+- /offerte-website : Offerte website of webshop aanvragen
 - /webshop-laten-maken : Webshop laten maken
 - /website-voor-horeca : Website voor horeca en food
 - /website-voor-vakmannen : Website voor vakmannen

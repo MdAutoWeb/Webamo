@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { withSocialMetadata } from "@/lib/site-metadata";
 import PricingGrid from "@/components/ui/PricingGrid";
 import PricingCard from "@/components/ui/PricingCard";
@@ -204,9 +205,29 @@ export default function TarievenPage() {
 
       <section>
         <div className="max-w-[720px] mx-auto px-5 py-12 text-center">
-          <p className="text-[14px] text-[#6B7280] leading-[1.7]">
+          <p className="text-[14px] text-[#6B7280] leading-[1.7] mb-3">
             Twijfel je welk pakket past? Plan een gratis gesprek. We bekijken
             samen wat je echt nodig hebt.
+          </p>
+          <p className="text-[14px] text-[#6B7280] leading-[1.7] mb-3">
+            Meer over{" "}
+            <Link
+              href="/webdesign-brugge"
+              className="font-medium text-[#2563EB] hover:underline"
+            >
+              website laten maken in Brugge
+            </Link>
+            .
+          </p>
+          <p className="text-[14px] text-[#6B7280] leading-[1.7]">
+            Liever eerst een voorstel op maat?{" "}
+            <Link
+              href="/offerte-website"
+              className="font-medium text-[#2563EB] hover:underline"
+            >
+              Vraag een offerte voor je website aan
+            </Link>
+            .
           </p>
         </div>
       </section>

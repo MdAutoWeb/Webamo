@@ -6,6 +6,7 @@ const nav = [
   { href: "/diensten", label: "Diensten" },
   { href: "/cases", label: "Cases" },
   { href: "/tarieven", label: "Tarieven" },
+  { href: "/offerte-website", label: "Offerte website" },
   { href: "/webshop-laten-maken", label: "Webshop laten maken" },
   { href: "/website-voor-horeca", label: "Voor horeca & food" },
   { href: "/website-voor-vakmannen", label: "Voor vakmannen" },

@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/website-voor-horeca`, priority: 0.85, changeFrequency: "monthly" as const },
     { url: `${base}/contact`, priority: 0.7, changeFrequency: "yearly" as const },
     { url: `${base}/webdesign-brugge`, priority: 0.8, changeFrequency: "monthly" as const },
+    { url: `${base}/offerte-website`, priority: 0.85, changeFrequency: "monthly" as const },
     { url: `${base}/privacy`, priority: 0.3, changeFrequency: "yearly" as const },
     { url: `${base}/cookies`, priority: 0.3, changeFrequency: "yearly" as const },
   ].map((r) => ({ ...r, lastModified: LAST_UPDATED }));
